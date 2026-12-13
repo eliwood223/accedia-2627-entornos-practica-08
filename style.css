@@ -6,3 +6,8 @@ body {
 h1 {
     color: darkblue;
 }
+
+footer {
+    margin-top: 2rem;
+    color: gray;
+}
